@@ -1,0 +1,10 @@
+*.ino text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.ini text eol=lf
+*.jpeg binary
+*.jpg binary
+*.png binary
+*.mp4 binary
+*.pdf binary
+
